@@ -182,7 +182,7 @@
 3. Добавьте сообщение (необязательно)
 4. Нажмите **"Отправить"**
 
-<img width="1080" height="2219" alt="image" src="https://github.com/user-attachments/assets/4096e076-90a1-4c88-9afb-0fac6335d16e" />
+<img width="540" height="1109" alt="image" src="https://github.com/user-attachments/assets/4096e076-90a1-4c88-9afb-0fac6335d16e" />
 
 ---
 
